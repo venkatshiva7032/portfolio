@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Portfolio of V. Venkat Shiva - B.Tech Computer Science student"/>
+    <title>V. Venkat Shiva - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars" id="menu-icon"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <i class="fas fa-moon mode-toggle" id="mode-toggle"></i>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero">
+        <img src="https://res.cloudinary.com/dnne2lhan/image/upload/v1772127196/WhatsApp_Image_2026-02-26_at_11.00.59_PM_vuitb1.jpg" alt="V. Venkat Shiva">
+        <h1 class="typing">V. Venkat Shiva</h1>
+        <p class="tagline">B.Tech Computer Science Student | NIAT, India</p>
+        <div class="hero-buttons">
+            <a href="YOUR_RESUME_LINK.pdf" class="btn" download>Download Resume</a>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container fade-in">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>Hello! I'm V. Venkat Shiva, a passionate B.Tech Computer Science student at NIAT, India.</p>
+            <p>My goal is to build innovative software solutions and continuously grow as a developer.</p>
+            <p>I love exploring new technologies and turning ideas into working projects.</p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container fade-in">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <div>Python</div>
+            <div>JavaScript</div>
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>Tailwind CSS</div>
+            <div>Git</div>
+            <div>GitHub</div>
+            <div>VS Code</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container fade-in">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="card">
+                <h3>EVENT ZONE</h3>
+                <p>Event Zone is a responsive event registration website that displays upcoming events with clear details like date, venue, and type. It allows users to view schedules, register easily through simple forms, and receive confirmation after successful registration.</p>
+                <p><strong>Technologies used:</strong> HTML & CSS</p>
+                <div class="project-links">
+                    <a href="YOUR_EVENT_ZONE_LIVE_LINK" target="_blank" class="btn">Live Demo</a>
+                    <a href="YOUR_EVENT_ZONE_GITHUB_LINK" target="_blank" class="btn">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Smart Expense Manager</h3>
+                <p>Smart Expense Manager is a simple and interactive web-based application designed to help users track and manage daily expenses efficiently. It allows users to enter details like amount, category, date, and payment mode while automatically updating totals and summaries. The system provides a clean interface and real-time updates for better and organized expense management.</p>
+                <p><strong>Technologies used:</strong> HTML & Tailwind CSS, JavaScript</p>
+                <div class="project-links">
+                    <a href="YOUR_EXPENSE_MANAGER_LIVE_LINK" target="_blank" class="btn">Live Demo</a>
+                    <a href="YOUR_EXPENSE_MANAGER_GITHUB_LINK" target="_blank" class="btn">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container fade-in">
+        <h2>Get In Touch</h2>
+        <div class="contact-section">
+            <form class="contact-form" id="contactForm">
+                <h3>Contact Me</h3>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input type="tel" id="mobile" name="mobile" required placeholder="Your Mobile Number">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Your Message"></textarea>
+                </div>
+                <button type="submit" class="btn">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+    </footer>
+
+    <!-- Scroll to Top -->
+    <div id="scroll-top"><i class="fas fa-arrow-up"></i></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
